@@ -43,5 +43,3 @@ modules:
         - flatpak
 
   # Flatpak isn't a feature present here
-
-  - type: signing # this sets up the proper policy & signing files for signed images to work fully
