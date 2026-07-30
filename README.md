@@ -1,4 +1,6 @@
-# TorusOS &nbsp; [![bluebuild build badge](https://github.com/blue-build/template/actions/workflows/build.yml/badge.svg)](https://github.com/blue-build/template/actions/workflows/build.yml)
+# TorusOS (unsigned rapidtest branch) &nbsp; [![bluebuild build badge](https://github.com/blue-build/template/actions/workflows/build.yml/badge.svg)](https://github.com/blue-build/template/actions/workflows/build.yml)
+
+***DO NOT OPEN A PULL REQUEST OR ANY OTHER MURGE REQUEST TYPE FROM THIS BRANCH TO MAIN***
 
 TODO: add more text
 
