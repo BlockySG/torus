@@ -25,15 +25,15 @@ modules:
     install:
       packages:
         - micro
-        - sddm
+        - lightdm
         - icewm                # Super-fast window manager
         - xinit                # Minimal X11 layer
         - remmina              # Multi-protocol RDP/VNC framework
         - remmina-plugins-rdp
         - remmina-plugins-vnc
-        - pcmanfm              # Lightweight file manager
+        # - pcmanfm               Lightweight file manager
         - openh264
-        - netsurf-gtk
+        - konqueror
         # --- TorusOS Enterprise Security Layer ---
         - nftables             # Zero-overhead kernel firewall
         - clamav               # On-demand antivirus
