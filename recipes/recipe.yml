@@ -32,13 +32,17 @@ modules:
         - remmina-plugins-rdp
         - remmina-plugins-vnc
         - pcmanfm              # Lightweight file manager
+        - openh264
+        - qutebrowser
         # --- TorusOS Enterprise Security Layer ---
         - nftables             # Zero-overhead kernel firewall
         - clamav               # On-demand antivirus
         - rkhunter             # Hyper-light
         - clamd
+        - ufw
     remove:
       packages:
         - flatpak
+        - firefox
 
   # Flatpak isn't a feature present here
