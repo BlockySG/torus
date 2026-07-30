@@ -33,7 +33,7 @@ modules:
         - remmina-plugins-vnc
         - pcmanfm              # Lightweight file manager
         - openh264
-        - qutebrowser
+        - netsurf-gtk
         # --- TorusOS Enterprise Security Layer ---
         - nftables             # Zero-overhead kernel firewall
         - clamav               # On-demand antivirus
@@ -44,5 +44,6 @@ modules:
       packages:
         - flatpak
         - firefox
+        - systemd-networkd
 
   # Flatpak isn't a feature present here
