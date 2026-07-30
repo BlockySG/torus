@@ -1,5 +1,7 @@
 # TorusOS &nbsp; [![bluebuild build badge](https://github.com/blue-build/template/actions/workflows/build.yml/badge.svg)](https://github.com/blue-build/template/actions/workflows/build.yml)
 
+TODO: add more text
+
 ## Installation
 
 > [!WARNING]  
