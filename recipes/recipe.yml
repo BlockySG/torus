@@ -37,7 +37,6 @@ modules:
         - clamav               # On-demand antivirus
         - rkhunter             # Hyper-light
         - clamd
-        - xorg
     remove:
       packages:
         - flatpak
