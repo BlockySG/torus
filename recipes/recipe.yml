@@ -25,7 +25,7 @@ modules:
     install:
       packages:
         - micro
-        - lightdm
+        - sddm
         - icewm                # Super-fast window manager
         - xinit                # Minimal X11 layer
         - remmina              # Multi-protocol RDP/VNC framework
