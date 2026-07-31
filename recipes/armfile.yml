@@ -1,0 +1,49 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+# image will be published to ghcr.io/<user>/<name>
+name: rawtorusarm
+# description will be included in the image's metadata
+description: TorusOS OCI Image (unsigned).
+
+# the base image to build on top of (FROM) and the version tag to use
+base-image: ghcr.io/ublue-os/base-main
+image-version: 43 # latest is also supported if you want new updates ASAP
+
+# module configuration, executed in order
+# you can include multiple instances of the same module
+modules:
+  - type: files
+    files:
+      - source: system
+        destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
+
+  - type: script
+    scripts:
+      - fixrepo.sh
+
+  - type: dnf
+    install:
+      packages:
+        - micro
+        - lightdm
+        - icewm                # Super-fast window manager
+        - xinit                # Minimal X11 layer
+        - remmina              # Multi-protocol RDP/VNC framework
+        - remmina-plugins-rdp
+        - remmina-plugins-vnc
+        # - pcmanfm               Lightweight file manager
+        - openh264
+        - konqueror
+        # --- TorusOS Enterprise Security Layer ---
+        - nftables             # Zero-overhead kernel firewall
+        - clamav               # On-demand antivirus
+        - rkhunter             # Hyper-light
+        - clamd
+        - ufw
+    remove:
+      packages:
+        - flatpak
+        - firefox
+        - systemd-networkd
+
+  # Flatpak isn't a feature present here
