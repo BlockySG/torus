@@ -6,7 +6,7 @@ name: rawtorusarm
 description: TorusOS OCI Image (unsigned).
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/ublue-os/base-main
+base-image: quay.io/fedora/fedora-bootc
 image-version: 43 # latest is also supported if you want new updates ASAP
 
 # module configuration, executed in order
@@ -31,6 +31,8 @@ modules:
         - remmina              # Multi-protocol RDP/VNC framework
         - remmina-plugins-rdp
         - remmina-plugins-vnc
+        - systemd
+        - systemd-boot
         # - pcmanfm               Lightweight file manager
         - openh264
         - konqueror
