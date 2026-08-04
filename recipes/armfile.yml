@@ -31,7 +31,7 @@ modules:
         - systemd-boot
         # - pcmanfm               Lightweight file manager
         # openh264 removed because scope has changed 
-        - firefox-esr
+        - firefox
         - '@virtualization'
         # --- TorusOS Enterprise Security Layer ---
         - nftables             # Zero-overhead kernel firewall
