@@ -1,4 +1,4 @@
-name: build-unsigned
+name: build-unsigned-srv
 on:
   schedule:
     - cron:
